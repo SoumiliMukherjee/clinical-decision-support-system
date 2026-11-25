@@ -1,6 +1,9 @@
 # Clinical Decision Support System for Emergency Room Admission
 
 An AI-powered clinical decision-support prototype that estimates the likelihood of emergency room admission using patient demographic information and initial vital signs.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://clinical-decision-support-system-slyq2qrkprrxhrqcstrunj.streamlit.app/)
+
+**Live Demo:** [https://clinical-decision-support-system-slyq2qrkprrxhrqcstrunj.streamlit.app/](https://clinical-decision-support-system-slyq2qrkprrxhrqcstrunj.streamlit.app/)
 
 ## Overview
 
